@@ -213,4 +213,4 @@ when an entry is invalid or outside those allocations.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MIT with the No Claude condition](LICENSE).
